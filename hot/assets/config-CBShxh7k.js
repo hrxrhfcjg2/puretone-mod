@@ -1,0 +1,1 @@
+const e="wx79f2c4418704b4f8",t="wx72b795aca60ad321",i="4efcab88b700769e376e3f6087b8abc9",c="33e486041e5e25729a4e3d2da7502f9a";const p="205141",a="101706348",s={wx_appid:e,wx_lite_appid:t,wx_secret:i,wx_lite_secret:c,srcappid:2919,appid:1005,apiver:20,clientver:20489,liteAppid:3116,liteClientver:11440,qq_appid:p,qq_lite_appid:a};export{s as r};

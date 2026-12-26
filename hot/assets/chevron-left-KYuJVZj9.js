@@ -1,0 +1,1 @@
+import{g as o}from"./crypto-2sao8TPm.js";var e={},r;function n(){if(r)return e;r=1;const t={width:24,height:24,body:'<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 6l-6 6l6 6"/>'};return e.__esModule=!0,e.default=t,e}var i=n();const s=o(i);export{s as i};
